@@ -1,0 +1,17 @@
+LIBRARY ViceHook.dll
+EXPORTS
+    scriptRegister
+    scriptUnregister
+    scriptWait
+    nativeInit
+    nativePush64
+    nativeCall
+    nativeExists
+    menuPageAdd
+    menuItemAdd
+    menuRegistryVersion
+    menuPageList
+    menuPageInfo
+    menuItemInfo
+    menuItemUse
+    logLine
